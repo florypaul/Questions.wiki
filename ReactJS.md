@@ -5,3 +5,4 @@
 5. Warning: Can't perform a React state update on an unmounted component. console error??
 https://exerror.com/cant-perform-a-react-state-update-on-an-unmounted-component-in-react-hooks/ **
 https://jasonwatmore.com/post/2021/08/27/react-how-to-check-if-a-component-is-mounted-or-unmounted
+https://stackoverflow.com/questions/56442582/react-hooks-cant-perform-a-react-state-update-on-an-unmounted-component#:~:text=Can%27t%20perform%20a%20React%20state%20update%20on%20an,and%20asynchronous%20tasks%20in%20a%20useEffect%20cleanup%20function
