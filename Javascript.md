@@ -26,7 +26,8 @@ https://javascript.info/settimeout-setinterval
     8. http methods
 https://www.techtarget.com/searchapparchitecture/tip/The-5-essential-HTTP-methods-in-RESTful-API-development
 
-
+   9. States in Promises
+https://www.geeksforgeeks.org/es6-promises
 
 ***
 
