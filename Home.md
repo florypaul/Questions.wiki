@@ -27,10 +27,6 @@ https://javascript.info/settimeout-setinterval
 https://www.techtarget.com/searchapparchitecture/tip/The-5-essential-HTTP-methods-in-RESTful-API-development
 
 
-   8. http methods 
-
-https://www.techtarget.com/searchapparchitecture/tip/The-5-essential-HTTP-methods-in-RESTful-API-development
-
 
 ***
 
