@@ -29,6 +29,19 @@ https://www.techtarget.com/searchapparchitecture/tip/The-5-essential-HTTP-method
    9. States in Promises
 https://www.geeksforgeeks.org/es6-promises
 
+
+   9. CORS Issue 
+
+``axios.get(`https://cors-anywhere.herokuapp.com/[YOUR_API_URL]`,{headers: {``
+``Access-Control-Allow-Origin': '*'``
+``Access-Control-Allow-Credentials: true``
+``}})``
+      ``.then(response => console.log(response:data);``
+  ``}``
+
+**give * or give website link - http://siteA.com**
+https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+https://portswigger.net/web-security/cors/access-control-allow-origin#:~:text=What%20is%20the%20Access%2DControl,permitted%20origin%20of%20the%20request.
 ***
 
 
