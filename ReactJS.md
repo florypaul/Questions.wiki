@@ -1,5 +1,6 @@
 1. HOC - https://flexiple.com/react/introduction-to-higher-order-components-in-react-by-example/
 https://www.codingame.com/playgrounds/8595/reactjs-higher-order-components-tutorial
+https://www.smashingmagazine.com/2020/06/higher-order-components-react/ ***
 2. React Fragments
 3. Passing data Parent to child 
 4. Passing data Child to Parent
