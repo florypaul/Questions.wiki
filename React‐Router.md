@@ -71,9 +71,9 @@ Nested routes are used in web applications to create a hierarchy of routes withi
 
 A Layout Route refers to a route in a web application that is responsible for rendering the overall layout or structure of a page, including common elements such as headers, footers, navigation bars, and sidebars. Layout routes typically wrap around other routes or components, providing a consistent layout across multiple pages while allowing the content within the layout to change dynamically based on the current route or URL.
 
-**What does the <Outlet /> component do? When do you use it?**
+**What does the` <Outlet />` component do? When do you use it?**
 
-The <Outlet /> component is used in conjunction with nested routes in frameworks like React Router or Vue Router. It acts as a placeholder where child routes or components specified in the parent route will be rendered. You use the <Outlet /> component within the parent component's JSX to indicate where the child components should be rendered. Essentially, it allows you to define a layout or container component with nested routes, where the content of each nested route is dynamically inserted.
+The` <Outlet />` component is used in conjunction with nested routes in frameworks like React Router or Vue Router. It acts as a placeholder where child routes or components specified in the parent route will be rendered. You use the `<Outlet /> `component within the parent component's JSX to indicate where the child components should be rendered. Essentially, it allows you to define a layout or container component with nested routes, where the content of each nested route is dynamically inserted.
 
 **What is an "Index Route"?**
 
