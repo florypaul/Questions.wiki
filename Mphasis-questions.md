@@ -18,7 +18,7 @@ height: 25mm; /* 25 millimeters */
 height: 20pt; /* 20 points */
 height: 3pc; /* 3 picas */
 
-2. How do you check performance of a function 
+### 2. How do you check performance of a function 
 
 `    we can use performance.now() to check the function performance `
 
@@ -30,3 +30,14 @@ height: 3pc; /* 3 picas */
     `const duration = end - start;`
 
     `console.log("Duration:", duration, "milliseconds");`
+
+### 3. Perfect Number:
+ A (positive integer) number is called a perfect number, if the sum of all of its factors, except the number itself, is equal to the number itself, then that number is called a perfect number.
+
+// For example, all the factors of number 6 are: 1, 2, 3, and 6. But, we have to remove 6 from that list; so if you add 1 + 2 + 3; you get 6! So, 6 is a perfect number.
+
+// Problem Statement: Write a program to find all perfect numbers between 1 and given number N.
+
+// Interesting tidbits: Check out this interesting relationship between Perfect Numbers and Mersenne Primes:
+
+// www.youtube.com/watch?v=T0xKHwQH-4I
