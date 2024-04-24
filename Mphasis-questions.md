@@ -41,3 +41,7 @@ height: 3pc; /* 3 picas */
 // Interesting tidbits: Check out this interesting relationship between Perfect Numbers and Mersenne Primes:
 
 // www.youtube.com/watch?v=T0xKHwQH-4I
+
+### 4. ~, > and + css selectors
+
+https://techbrij.com/css-selector-adjacent-child-sibling
