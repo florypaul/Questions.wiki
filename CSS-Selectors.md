@@ -1,0 +1,1 @@
+https://github.com/florypaul/Questions/blob/main/CSS%20Selector%20Cheat%20Sheet%20-%20Dark.pdf
