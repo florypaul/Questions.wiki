@@ -46,7 +46,60 @@ height: 3pc; /* 3 picas */
 
 https://techbrij.com/css-selector-adjacent-child-sibling
 
-### 5. How to give styles to mobile devices without media queries
+###5. how to display html5 elements in older browser by passing elements
+To display HTML5 elements in older browsers that may not recognize them natively, you can use a technique called "element passing" or "element shimming". This involves creating JavaScript or CSS fallbacks for HTML5 elements to ensure they are displayed and styled properly in older browsers.
+
+Here's an example of how you can achieve this using JavaScript for a few common HTML5 elements:
+
+ `     	<!DOCTYPE html>`
+
+      	`<html lang="en">`
+
+      	`<head>`
+        	`<meta charset="UTF-8">`
+        	`<title>HTML5 Element Shimming</title>`
+        	`<script>`
+          	`// JavaScript to create HTML5 element fallbacks for older browsers`
+          	`document.createElement('header');`
+          	`document.createElement('nav');`
+          	`document.createElement('section');`
+
+          	`document.createElement('article');`
+         	 `document.createElement('aside');`
+          	`document.createElement('footer');`
+        	`</script>`
+        	`<style>`
+          	`/* CSS for HTML5 elements */`
+         	 `header, nav, section, article, aside, footer {`
+           	 `display: block;`
+          	`}`
+        	`</style>`
+      	`</head>`
+      	`<body>`
+        	`<!-- HTML5 structure -->`
+        	`<header>`
+         	 `<h1>Main Header</h1>`
+       	 `</header>`
+        	`<nav>`
+          	`<ul>`
+           	 `<li><a href="#">Link 1</a></li>`
+          	  `<li><a href="#">Link 2</a></li>`
+            	`<li><a href="#">Link 3</a></li>`
+         	 `</ul>`
+        	`</nav>`
+        	`<section>`
+          	`<h2>Section Title</h2>`
+        	  `<p>This is a section.</p>`
+        	`</section>`
+        	`<footer>`
+          	`<p>Copyright &copy; 2024</p>`
+        	`</footer>`
+      	`</body>`
+      	`</html>`
+
+
+
+### 6. How to give styles to mobile devices without media queries
 @supports (not (hover: hover)) {
 
   /* CSS rules here will only apply to devices without hover support */
