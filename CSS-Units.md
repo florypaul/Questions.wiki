@@ -20,6 +20,21 @@ View Width and View Height - vw and vh are relative to screen size
 
 ### Rem vs em
 
+Rem and em are relative to the font-size defined
+
+Rem is relative to the root  font size 
+em is relative to it's parent font size - 1em = 100% of it's parent font size e.g parent { font-size: 30px} then child will be 100% of parent size
+Rem  will always be same no matter where you give it on the page) but em will be different based on parent
+
+![image](https://github.com/florypaul/Questions/assets/101526610/3a0b08f9-7961-497d-ba40-29739bd8297d)
+
+
+**em** can be used for scenarios where you want the other items like icon with it also to increase, in the picture below the redbox icon also increased 
+![image](https://github.com/florypaul/Questions/assets/101526610/d0e09319-256a-454c-927b-311bf64b6904)
 
 
 ### How percentage units scale
+
+Percentage is also like em relative to it's parent's font size
+
+### FR unit - works only with Flex box containers
