@@ -45,3 +45,6 @@ height: 3pc; /* 3 picas */
 ### 4. ~, > and + css selectors
 
 https://techbrij.com/css-selector-adjacent-child-sibling
+
+### 5. How to give styles to mobile devices with media queries
+
