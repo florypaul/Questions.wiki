@@ -44,4 +44,5 @@ color: blue
 
 1. @media speech: This media query selects styles that are applied when the document is rendered for speech synthesis.
 2. Inside the @media speech block, you can define CSS rules tailored for speech synthesis. For example, you might adjust font families, line heights, or colors to optimize readability for speech output.
+
 3.You can also hide visual elements that may not be relevant for speech output using CSS selectors like img, video, canvas, svg, etc., and setting their display property to none.
