@@ -63,4 +63,4 @@ Output of the below code:
 
 3. if (console.log("20")) { console.log("hello") }: This line will first log "20" to the console and return undefined (the return value of console.log). Since undefined is a falsy value, the if condition evaluates to false, and "hello" will not be printed.
 
-4. console.log(1 + 2 + 3 + "20" + 1 + 2 + 1): This expression starts with arithmetic addition: 1 + 2 + 3 equals 6. Then it encounters a string "20", so it concatenates "6" with "20", resulting in "620". The subsequent additions (1 + 2 + 1) are straightforward arithmetic, resulting in 4. So, the final output will be "6204121".
+4. console.log(1 + 2 + 3 + "20" + 1 + 2 + 1): This expression starts with arithmetic addition: 1 + 2 + 3 equals 6. Then it encounters a string "20", so it concatenates "6" with "20", resulting in "620". since 620 is a string now the numbers will be concatenated as is. So, the final output will be "6204121".
