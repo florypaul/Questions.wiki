@@ -52,3 +52,15 @@ Here's the breakdown:
 8. Promise.race([promise1, promise2]).then((value) => { console.log(value); });: Again, executes the race between promise1 and promise2. Since promise2 already resolved, "five" is printed again.
 
 _So, the output follows the order: "zero" -> "four" -> "two" -> "five" -> "three"._
+
+***
+
+
+Output of the below code:
+1. console.log("20" + 1): This statement concatenates the string "20" with the number 1. Since one of the operands is a string, JavaScript converts the number to a string and performs concatenation. So, the output will be "201".
+
+2. console.log(1 + "1" + 2 + 4): Here, we have a series of additions. JavaScript starts with the number 1, then encounters a string "1", so it coerces the number into a string and concatenates, resulting in "11". Then it continues concatenating with the number 2, resulting in "112". Finally, it adds the number 4. So, the output will be "1124".
+
+3. if (console.log("20")) { console.log("hello") }: This line will first log "20" to the console and return undefined (the return value of console.log). Since undefined is a falsy value, the if condition evaluates to false, and "hello" will not be printed.
+
+4. console.log(1 + 2 + 3 + "20" + 1 + 2 + 1): This expression starts with arithmetic addition: 1 + 2 + 3 equals 6. Then it encounters a string "20", so it concatenates "6" with "20", resulting in "620". The subsequent additions (1 + 2 + 1) are straightforward arithmetic, resulting in 4. So, the final output will be "6204121".
